@@ -1,7 +1,7 @@
 # Files
 ### Pi Code:
-* eth_client.py
-* PSICalGui3.py
+* eth_client.py - Code called by PSICalGui3.py if offloading is checked
+* PSICalGui3.py - Added option to offload processing
 
 ### Mac Code:
 * eth_server.py - Non-GUI code to run server (not object-oriented)
